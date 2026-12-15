@@ -1,0 +1,12 @@
+# What the build names the bundle in each agent's manifest: the Claude Code
+# and Codex plugin and marketplace, and the Gemini CLI extension.
+name: displacer
+description: Skills that teach coding agents to use a project's services through displacer instead of starting their own.
+version: 0.1.0
+owner:
+  name: displacer
+  url: https://displacer.sh
+homepage: https://displacer.sh
+repository: https://github.com/displacer-sh/agent-skills
+license: Apache-2.0
+keywords: [displacer, docker-compose, services, worktrees, mcp]

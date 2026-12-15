@@ -1,0 +1,20 @@
+{
+  "name": "displacer",
+  "owner": {
+    "name": "displacer",
+    "url": "https://displacer.sh"
+  },
+  "metadata": {
+    "description": "Skills that teach coding agents to use a project's services through displacer instead of starting their own.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "displacer",
+      "source": "./",
+      "description": "Skills that teach coding agents to use a project's services through displacer instead of starting their own.",
+      "version": "0.1.0",
+      "category": "development"
+    }
+  ]
+}
