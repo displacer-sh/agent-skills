@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img alt="displacer agent skills" src="assets/header-light.png">
+</picture>
+
 # displacer agent skills
 
 Skills that teach coding agents to use a project's services through
@@ -204,6 +209,13 @@ make test vet
 ```
 
 `claude plugin validate .` checks the Claude Code plugin and marketplace.
+
+The header images in `assets/` come from displacer's site design. Its
+generator is `site/scripts/readme-header.mjs` in the displacer monorepo:
+
+```bash
+node scripts/readme-header.mjs ../../agent-skills/assets "AGENT SKILLS"
+```
 
 ## License
 
