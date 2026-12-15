@@ -3,10 +3,10 @@
   <img alt="displacer agent skills" src="assets/header-light.png">
 </picture>
 
-# displacer agent skills
+# Displacer agent skills
 
 Skills that teach coding agents to use a project's services through
-[displacer](https://displacer.sh) instead of starting their own. Each skill
+[Displacer](https://displacer.sh) instead of starting their own. Each skill
 is written once in the [Agent Skills](https://agentskills.io) format. A build
 step turns it into the files Claude Code, Codex, Gemini CLI, Cursor, GitHub
 Copilot, Windsurf and Cline load.
@@ -15,7 +15,7 @@ Copilot, Windsurf and Cline load.
 |---|---|
 | [`displacer`](skills/displacer/SKILL.md) | Load the env file, say what you're doing with `displacer_need` and `displacer_done`, run your branch's code with `displacer_sync`, and never start your own database or `docker compose up`. |
 
-The skill works best next to displacer's MCP server. `displacer init
+The skill works best next to Displacer's MCP server. `displacer init
 --agents-only` in a project wires that up for each agent.
 
 ## Layout
@@ -124,7 +124,7 @@ cp -R agent-skills/skills/displacer ~/.agents/skills/
 
 ### Gemini CLI
 
-Install the extension, which carries the skills:
+The extension carries the skills:
 
 ```bash
 gemini extensions install https://github.com/displacer-sh/agent-skills
@@ -179,7 +179,7 @@ to `~/.agents/skills/` for every project:
 mkdir -p .windsurf/skills && cp -R agent-skills/skills/displacer .windsurf/skills/
 ```
 
-Or add the rule, which Cascade applies when its description matches the task:
+Or add the rule. Cascade applies it when its description matches the task:
 
 ```bash
 mkdir -p .windsurf/rules && cp agent-skills/rules/windsurf/displacer.md .windsurf/rules/
@@ -200,7 +200,7 @@ or `~/.agents/skills/` for every project. Copy `skills/displacer` there.
 
 ## Develop
 
-Needs Go (the version in `go.mod`).
+You need Go at the version in `go.mod`.
 
 ```bash
 make build    # write every agent's files from skills/
@@ -210,8 +210,8 @@ make test vet
 
 `claude plugin validate .` checks the Claude Code plugin and marketplace.
 
-The header images in `assets/` come from displacer's site design. Its
-generator is `site/scripts/readme-header.mjs` in the displacer monorepo:
+The header images in `assets/` come from Displacer's site design. Their
+generator is `site/scripts/readme-header.mjs` in the Displacer monorepo:
 
 ```bash
 node scripts/readme-header.mjs ../../agent-skills/assets "AGENT SKILLS"
