@@ -210,12 +210,7 @@ make test vet
 
 `claude plugin validate .` checks the Claude Code plugin and marketplace.
 
-The header images in `assets/` come from Displacer's site design. Their
-generator is `site/scripts/readme-header.mjs` in the Displacer monorepo:
-
-```bash
-node scripts/readme-header.mjs ../../agent-skills/assets "AGENT SKILLS"
-```
+The header images in `assets/` come from Displacer's site design.
 
 ## License
 
